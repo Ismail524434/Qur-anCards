@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Изучение слов Корана</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📖 Изучение слов Корана</h1>
+            <p>Изучайте самые частые слова с интервальным повторением</p>
+        </div>
+
+        <div id="stats" class="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="totalWords">300</div>
+                <div class="stat-label">Всего слов</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="studiedWords">0</div>
+                <div class="stat-label">Изучено</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="reviewWords">0</div>
+                <div class="stat-label">На повторение</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="masteredWords">0</div>
+                <div class="stat-label">Освоено</div>
+            </div>
+        </div>
+
+        <div id="navigation" class="navigation">
+            <button class="nav-button primary" onclick="showSections()">
+                <h3>📚 Разделы</h3>
+                <p>Изучение по категориям</p>
+            </button>
+            <button class="nav-button accent" onclick="showReview()">
+                <h3>🔄 На повторение</h3>
+                <p>Слабые слова для повторения</p>
+            </button>
+            <button class="nav-button" onclick="showRandomStudy()">
+                <h3>🎲 Случайное изучение</h3>
+                <p>Изучение в случайном порядке</p>
+            </button>
+            <button class="nav-button" onclick="showProgress()">
+                <h3>📊 Прогресс</h3>
+                <p>Статистика изучения</p>
+            </button>
+        </div>
+
+        <div class="content" id="content">
+            <!-- Контент будет загружаться динамически -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
